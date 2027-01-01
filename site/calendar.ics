@@ -1,0 +1,460 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lecture-studio//course calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:CSE 151B · Deep Learning · Winter 2027
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+DTSTART:20260308T020000
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261101T020000
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270314T020000
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20271107T020000
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:lecture-0-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Course introduction
+DTSTART;TZID=America/Los_Angeles:20270105T140000
+DTEND;TZID=America/Los_Angeles:20270105T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-1-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 1: Introduction\, history and course roadmap
+DTSTART;TZID=America/Los_Angeles:20270105T140000
+DTEND;TZID=America/Los_Angeles:20270105T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-2-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 2: Single-layer networks and losses from maximum l
+ ikelihood
+DTSTART;TZID=America/Los_Angeles:20270107T140000
+DTEND;TZID=America/Los_Angeles:20270107T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-01-08-0f7802b5-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Discussion: TBD (Python\, PyTorch and probability refreshe
+ r)
+DTSTART;TZID=America/Los_Angeles:20270108T100000
+DTEND;TZID=America/Los_Angeles:20270108T105000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-3-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 3: Multilayer perceptrons\, expressivity and depth
+DTSTART;TZID=America/Los_Angeles:20270112T140000
+DTEND;TZID=America/Los_Angeles:20270112T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-4-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 4: Computational graphs\, automatic differentiatio
+ n and backpropagation
+DTSTART;TZID=America/Los_Angeles:20270114T140000
+DTEND;TZID=America/Los_Angeles:20270114T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-01-15-05909fc8-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Discussion: TBD
+DTSTART;TZID=America/Los_Angeles:20270115T100000
+DTEND;TZID=America/Los_Angeles:20270115T105000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:assessment-2027-01-11-650f818a-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Quiz 1 (book your time)
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+LOCATION:Triton Testing Center (https://tritontesting.ucsd.edu)\, book your
+  own time
+DESCRIPTION:Any time from Mon\, Jan 11 to Sat\, Jan 16\, 45 minutes. covers
+  2\, 3\, 4. exact days to be announced. Map: https://www.google.com/maps/s
+ earch/?api=1&query=Applied%20Physics%20and%20Mathematics%20Building%2C%20U
+ C%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-5-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 5: Optimization: SGD\, momentum\, Adam and learnin
+ g-rate schedules
+DTSTART;TZID=America/Los_Angeles:20270119T140000
+DTEND;TZID=America/Los_Angeles:20270119T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-6-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 6: Initialization\, normalization and residual con
+ nections
+DTSTART;TZID=America/Los_Angeles:20270121T140000
+DTEND;TZID=America/Los_Angeles:20270121T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:off-2027-01-18-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Martin Luther King\, Jr. Holiday (no class)
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-01-22-05909fc8-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Discussion: TBD
+DTSTART;TZID=America/Los_Angeles:20270122T100000
+DTEND;TZID=America/Los_Angeles:20270122T105000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-7-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 7: Generalization and regularization
+DTSTART;TZID=America/Los_Angeles:20270126T140000
+DTEND;TZID=America/Los_Angeles:20270126T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-8-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 8: Convolutional networks\, ResNets and segmentati
+ on
+DTSTART;TZID=America/Los_Angeles:20270128T140000
+DTEND;TZID=America/Los_Angeles:20270128T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-01-29-b50a1b8b-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Discussion: TBD (week of the asynchronous midterm)
+DTSTART;TZID=America/Los_Angeles:20270129T100000
+DTEND;TZID=America/Los_Angeles:20270129T105000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:assessment-2027-01-25-0d202476-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Midterm 1 (book your time)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+LOCATION:Triton Testing Center (https://tritontesting.ucsd.edu)\, book your
+  own time
+DESCRIPTION:Any time from Mon\, Jan 25 to Sat\, Jan 30\, 45 minutes. covers
+  lectures 1–7. exact days to be announced. Map: https://www.google.com/m
+ aps/search/?api=1&query=Applied%20Physics%20and%20Mathematics%20Building%2
+ C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-9-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 9: Running a deep learning project
+DTSTART;TZID=America/Los_Angeles:20270202T140000
+DTEND;TZID=America/Los_Angeles:20270202T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-10-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 10: Recurrent networks and state-space models
+DTSTART;TZID=America/Los_Angeles:20270204T140000
+DTEND;TZID=America/Los_Angeles:20270204T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-02-05-05909fc8-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Discussion: TBD
+DTSTART;TZID=America/Los_Angeles:20270205T100000
+DTEND;TZID=America/Los_Angeles:20270205T105000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-11-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 11: Attention and transformers
+DTSTART;TZID=America/Los_Angeles:20270209T140000
+DTEND;TZID=America/Los_Angeles:20270209T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-12-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 12: Self-supervised and representation learning
+DTSTART;TZID=America/Los_Angeles:20270211T140000
+DTEND;TZID=America/Los_Angeles:20270211T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-02-12-05909fc8-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Discussion: TBD
+DTSTART;TZID=America/Los_Angeles:20270212T100000
+DTEND;TZID=America/Los_Angeles:20270212T105000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:assessment-2027-02-08-c01a821e-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Quiz 2 (book your time)
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+LOCATION:Triton Testing Center (https://tritontesting.ucsd.edu)\, book your
+  own time
+DESCRIPTION:Any time from Mon\, Feb 8 to Sat\, Feb 13\, 45 minutes. exact d
+ ays to be announced. Map: https://www.google.com/maps/search/?api=1&query=
+ Applied%20Physics%20and%20Mathematics%20Building%2C%20UC%20San%20Diego%2C%
+ 20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-13-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 13: Language models\, scaling and compute
+DTSTART;TZID=America/Los_Angeles:20270216T140000
+DTEND;TZID=America/Los_Angeles:20270216T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-14-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 14: Reinforcement learning
+DTSTART;TZID=America/Los_Angeles:20270218T140000
+DTEND;TZID=America/Los_Angeles:20270218T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:off-2027-02-15-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Presidents' Day Holiday (no class)
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-02-19-05909fc8-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Discussion: TBD
+DTSTART;TZID=America/Los_Angeles:20270219T100000
+DTEND;TZID=America/Los_Angeles:20270219T105000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-15-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 15: Post-training: from pretrained model to assist
+ ant
+DTSTART;TZID=America/Los_Angeles:20270223T140000
+DTEND;TZID=America/Los_Angeles:20270223T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-16-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 16: Generative models I: autoencoders\, VAEs and G
+ ANs
+DTSTART;TZID=America/Los_Angeles:20270225T140000
+DTEND;TZID=America/Los_Angeles:20270225T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-02-26-05909fc8-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Discussion: TBD
+DTSTART;TZID=America/Los_Angeles:20270226T100000
+DTEND;TZID=America/Los_Angeles:20270226T105000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:assessment-2027-02-22-fae66f3b-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Quiz 3 (book your time)
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+LOCATION:Triton Testing Center (https://tritontesting.ucsd.edu)\, book your
+  own time
+DESCRIPTION:Any time from Mon\, Feb 22 to Sat\, Feb 27\, 45 minutes. exact 
+ days to be announced. Map: https://www.google.com/maps/search/?api=1&query
+ =Applied%20Physics%20and%20Mathematics%20Building%2C%20UC%20San%20Diego%2C
+ %20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-17-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 17: Generative models II: diffusion and flow match
+ ing
+DTSTART;TZID=America/Los_Angeles:20270302T140000
+DTEND;TZID=America/Los_Angeles:20270302T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-18-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 18: Multimodal learning: CLIP\, vision-language mo
+ dels and text-to-image
+DTSTART;TZID=America/Los_Angeles:20270304T140000
+DTEND;TZID=America/Los_Angeles:20270304T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-03-05-05909fc8-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Discussion: TBD
+DTSTART;TZID=America/Los_Angeles:20270305T100000
+DTEND;TZID=America/Los_Angeles:20270305T105000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-19-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 19: Robustness and understanding
+DTSTART;TZID=America/Los_Angeles:20270309T140000
+DTEND;TZID=America/Los_Angeles:20270309T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-20-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Lecture 20: Safety\, ethics\, open questions and review
+DTSTART;TZID=America/Los_Angeles:20270311T140000
+DTEND;TZID=America/Los_Angeles:20270311T152000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-03-12-b50a1b8b-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Discussion: TBD (week of the asynchronous midterm)
+DTSTART;TZID=America/Los_Angeles:20270312T100000
+DTEND;TZID=America/Los_Angeles:20270312T105000
+LOCATION:CENTR 113
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Center%20H
+ all%2C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:assessment-2027-03-08-984227ec-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Midterm 2 (book your time)
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+LOCATION:Triton Testing Center (https://tritontesting.ucsd.edu)\, book your
+  own time
+DESCRIPTION:Any time from Mon\, Mar 8 to Sat\, Mar 13\, 45 minutes. covers 
+ lectures 8–19. exact days to be announced. Map: https://www.google.com/m
+ aps/search/?api=1&query=Applied%20Physics%20and%20Mathematics%20Building%2
+ C%20UC%20San%20Diego%2C%20La%20Jolla%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:session-2027-03-18-34c8e585-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Project presentations
+DTSTART;TZID=America/Los_Angeles:20270318T150000
+DTEND;TZID=America/Los_Angeles:20270318T180000
+LOCATION:Center Hall 119
+DESCRIPTION:3:00–6:00 pm\, Center Hall 119. Map: https://www.google.com/m
+ aps/search/?api=1&query=Center%20Hall%2C%20UC%20San%20Diego%2C%20La%20Joll
+ a%2C%20CA%2092093
+END:VEVENT
+BEGIN:VEVENT
+UID:hours-0-cf4a1d24d78a
+DTSTAMP:20261231T204553Z
+SUMMARY:CSE 151B Office hours: Marc Niethammer
+DTSTART;TZID=America/Los_Angeles:20270105T160000
+DTEND;TZID=America/Los_Angeles:20270105T170000
+RRULE:FREQ=WEEKLY;UNTIL=20270312T075959Z
+LOCATION:CSE 4120
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=Computer%2
+ 0Science%20and%20Engineering%20Building%2C%20UC%20San%20Diego%2C%20La%20Jo
+ lla%2C%20CA%2092093
+END:VEVENT
+END:VCALENDAR

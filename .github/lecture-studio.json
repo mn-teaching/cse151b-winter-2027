@@ -1,8 +1,10 @@
 {
  "cse151b-winter-2027 59863f6b": {
-  "site/calendar.ics": "ead0f1e9512ae3bcb06e3b60c03401734ef96ce9",
-  "site/documents/course/notation/notation.html": "86b925211c85b141de57ee56213409ac30b2fce0",
-  "site/index.html": "f16a3253bd17265c3426aa76121c78b1bf981902",
+  "site/calendar.ics": "8632eaca681f720db808fa7f220e844a9a8d51bc",
+  "site/index.html": "fe048fb72d8ca64e9a452d39a50d0d15d9a1f35a",
+  "site/lectures/00-introduction/index.html": "86939c3682c1901aca4da925334fb9f345c8151b",
+  "site/lectures/00-introduction/readings/index.html": "1f5d3c09105265a83ea6875e3d49c9a93b5eaa8e",
+  "site/lectures/00-introduction/teaser.png": "dae66386c862bdb1a94d5b4a3ef8630bbfd57715",
   "site/team/basar-demir.jpg": "8460b943c7e34d36a4ee2b31cd0298282459c8f3",
   "site/team/deep-saran-masanam.jpg": "edd2cf3c3b2d0a9eddb302988c65c4412fd55309",
   "site/team/marc-niethammer.jpg": "65d859bce5f6b93d67425cc63bc890b5709a1883"

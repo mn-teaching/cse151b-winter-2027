@@ -2,6 +2,8 @@
 name: Deploy static content to Pages
 
 on:
+  push:
+    branches: ["main"]
   # By hand (Actions tab > "Deploy static content to Pages" > Run workflow), so nothing goes online by
   # accident while the course is being prepared. '- deploy: on push' under ## Website in the course's
   # connections.md makes the next publish add a push trigger here, and '- deploy: by hand' takes it away.
